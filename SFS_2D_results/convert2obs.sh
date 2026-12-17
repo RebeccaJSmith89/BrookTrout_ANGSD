@@ -10,9 +10,9 @@ for file in *.2dsfs; do
 
     cat "$file" | xargs -n 5 > temp
     awk '{$1=d++i FS $1;}1' temp > temp2
-    awk -v p="$pop1" '{printf "d" p "_" $1; for(i=2; i<=NF; i++) printf "\t%.0f", $i; printf "\n"}' temp2 > temp3
+    awk -v p="$pop1" '{printf "d" p "_" $1; for (i=2; i <=NF; i++) printf "\t%f", $i; printf "\n"}' temp2 > temp3
     cat temp3 >> "$out"
 
     rm -f temp temp2 temp3
-
+  mv "$out" obsfiles_noround/
 done

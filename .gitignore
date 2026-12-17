@@ -35,3 +35,12 @@ logs/
 # ANGSD default output files
 angsdput.arg
 fastsimcoal/*.obs
+# failed pilot 2 runs (wrong migration matrix)
+wrongmatrix_pilot2*/
+pilot2_wrongmatrix/
+
+# fastsimcoal run output, backups, binary
+fastsimcoal/runs/
+fastsimcoal/long1_runs/
+fastsimcoal/fsc28
+*.backup*
